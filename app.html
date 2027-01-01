@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>Hush control panel (demo)</title>
+    <!-- A demo of the local dashboard running on sample data: useful to click around, not a page to search for. -->
+    <meta name="robots" content="noindex, follow" />
+    <meta
+      name="description"
+      content="Control panel for Hush to start or resume runs, edit pipeline stages, verify audit-chain history, and manage settings."
+    />
+    <meta name="theme-color" content="#000000" />
+    <!-- The site address below is rewritten at build time (tools/build-pages.mjs) when SITE_URL is set. No script is needed. -->
+    <link rel="canonical" href="https://akshayjadhav237237-cmd.github.io/hush-agent/app.html" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23000000'/%3E%3Cpath d='M16 6v20M6 16h20M8.93 8.93l14.14 14.14M8.93 23.07L23.07 8.93' stroke='%2322FF6E' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hush — Control Panel" />
+    <meta
+      property="og:description"
+      content="Control panel for Hush to start or resume runs, edit pipeline stages, verify audit-chain history, and manage settings."
+    />
+    <meta property="og:url" content="https://akshayjadhav237237-cmd.github.io/hush-agent/app.html" />
+    <meta property="og:image" content="https://akshayjadhav237237-cmd.github.io/hush-agent/og.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Hush — Control Panel" />
+    <meta
+      name="twitter:description"
+      content="Control panel for Hush to start or resume runs, edit pipeline stages, verify audit-chain history, and manage settings."
+    />
+    <meta name="twitter:url" content="https://akshayjadhav237237-cmd.github.io/hush-agent/app.html" />
+    <meta name="twitter:image" content="https://akshayjadhav237237-cmd.github.io/hush-agent/og.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="max-width: 40rem; margin: 4rem auto; padding: 0 1rem; line-height: 1.6; font-family: system-ui, sans-serif">
+        <h1>Hush control panel</h1>
+        <p>The control panel needs JavaScript to run. Turn it on, or read the <a href="./docs/">documentation</a>, which works without it.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/app/main.tsx"></script>
+  </body>
+</html>
